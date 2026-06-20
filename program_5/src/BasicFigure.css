@@ -1,0 +1,30 @@
+.figure-card {
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  width: 150px;
+  transition: transform 0.3s;
+}
+.figure-card:hover {
+  transform: scale(1.1);
+}
+.figure-image {
+  width: 100%;
+  border-radius: 5px;
+}
+.figure-caption {
+  font-size: 14px;
+  margin-top: 5px;
+}
+.remove-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+.remove-btn:hover {
+  background-color: darkred;
+}

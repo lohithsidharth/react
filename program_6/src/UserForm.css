@@ -1,0 +1,52 @@
+.form-container {
+  width: 300px;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #f9f9f9;
+  text-align: center;
+}
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+.form-group label {
+  display: block;
+  font-weight: bold;
+}
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.error {
+  border-color: red;
+}
+.error-message {
+  color: red;
+  font-size: 12px;
+  margin: 0;
+}
+.toggle-btn {
+  margin-left: 5px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: blue;
+  text-decoration: underline;
+}
+.submit-btn {
+  width: 100%;
+  padding: 10px;
+  background: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.submit-btn:hover {
+  background: #218838;
+}

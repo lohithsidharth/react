@@ -1,0 +1,18 @@
+.gallery-container {
+  text-align: center;
+  margin: 20px;
+  font-family: Arial, sans-serif;
+}
+.input-container {
+  margin-bottom: 20px;
+}
+.input-container input {
+  margin: 5px;
+  padding: 8px;
+}
+.figure-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}

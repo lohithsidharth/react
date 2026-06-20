@@ -1,0 +1,14 @@
+nav a {
+  margin: 10px;
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+}
+nav a.active {
+  font-weight: bold;
+  color: blue;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
